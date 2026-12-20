@@ -1,0 +1,21 @@
+# Dependabot: wöchentliche Updates für Abhängigkeiten und GitHub Actions.
+# Die Verzeichnisse müssen die jeweiligen Manifeste enthalten (pom.xml, package.json, *.tf).
+# Bis dahin meldet Dependabot für fehlende Manifeste Fehler; ggf. Einträge erst später aktivieren.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "maven"
+    directory: "/backend"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "npm"
+    directory: "/frontend"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "terraform"
+    directory: "/infra/envs/dev"
+    schedule:
+      interval: "weekly"

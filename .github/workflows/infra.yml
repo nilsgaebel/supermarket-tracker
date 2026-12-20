@@ -1,0 +1,33 @@
+name: infra
+
+on:
+  push:
+    paths:
+      - "infra/**"
+      - ".github/workflows/infra.yml"
+  pull_request:
+    paths:
+      - "infra/**"
+      - ".github/workflows/infra.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: infra/envs/dev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+      - name: Format check
+        run: terraform fmt -check -recursive ../..
+      - name: Init (ohne Backend)
+        run: terraform init -backend=false
+      - name: Validate
+        run: terraform validate
+
+  # Bewusst kein automatisches apply. Deployment später als eigener Workflow
+  # mit manueller Freigabe und OIDC-Anbindung an AWS (keine langlebigen Access Keys).

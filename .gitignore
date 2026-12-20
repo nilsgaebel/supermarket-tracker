@@ -1,0 +1,37 @@
+# Secrets und lokale Konfiguration
+.env
+.env.*
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+.claude/settings.local.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Backend (Maven/Quarkus)
+backend/target/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# IDE und OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Bon-Fotos NIE einchecken (Repo ist öffentlich).
+# Bilder bleiben lokal; als Testdaten nur bereinigte JSON-Fixtures einchecken.
+# Ausnahme nur nach manueller Schwärzung und bewusst mit: git add -f <datei>
+testdata/receipts/_raw/
+testdata/receipts/**/*.jpg
+testdata/receipts/**/*.jpeg
+testdata/receipts/**/*.png
+testdata/receipts/**/*.heic
+testdata/receipts/**/*.heif
+testdata/receipts/**/*.pdf
