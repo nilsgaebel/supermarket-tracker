@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "store": "ALDI",
+  "purchasedOn": "2026-12-28",
+  "totalCents": 2014,
+  "depositCents": 0,
+  "items": [
+    {
+      "rawName": "PHILADELPHIA, SORT.",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 89,
+      "lineTotalCents": 89
+    },
+    {
+      "rawName": "BLATTCLEMENT./-MANDARI",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 259,
+      "lineTotalCents": 259
+    },
+    {
+      "rawName": "LEERDAMMER SCHEIBENKÄS",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 269,
+      "lineTotalCents": 269
+    },
+    {
+      "rawName": "WEIHENSTEPHAN RAHMJOGH",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 49,
+      "lineTotalCents": 49
+    },
+    {
+      "rawName": "HIGH PROTEIN SKYR FRUC",
+      "quantity": 2,
+      "unit": "PIECE",
+      "unitPriceCents": 79,
+      "lineTotalCents": 158
+    },
+    {
+      "rawName": "NATURJOGHURT 1000",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 159,
+      "lineTotalCents": 159
+    },
+    {
+      "rawName": "WEIHENSTEPHAN RAHMJOGH",
+      "quantity": 2,
+      "unit": "PIECE",
+      "unitPriceCents": 49,
+      "lineTotalCents": 98
+    },
+    {
+      "rawName": "HERZHAFTE EDELSALAMI -",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 139,
+      "lineTotalCents": 139
+    },
+    {
+      "rawName": "NUSSBEISSER FEINHERB N",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 119,
+      "lineTotalCents": 119
+    },
+    {
+      "rawName": "HIGH PROTEIN SKYR FRUC",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 79,
+      "lineTotalCents": 79
+    },
+    {
+      "rawName": "MEHRKORNSCHNITTE",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 119,
+      "lineTotalCents": 119
+    },
+    {
+      "rawName": "HARIBO SORTIMENT",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 79,
+      "lineTotalCents": 79
+    },
+    {
+      "rawName": "ÄPFEL ELSTAR 1KG",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 199,
+      "lineTotalCents": 199
+    },
+    {
+      "rawName": "TRAUBEN HELL KERNLOS",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 199,
+      "lineTotalCents": 199
+    }
+  ],
+  "notes": [
+    "Same product appears on several lines (SKYR 2x plus 1x, RAHMJOGHURT 1x plus 2x).",
+    "Quantity lines '2 x 0,79' and '2 x 0,49' sit above the article they belong to.",
+    "Receipt notes a technical defect of the security device, its timestamps are UTC (one hour behind local time)."
+  ]
+}

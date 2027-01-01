@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "store": "ALDI",
+  "purchasedOn": "2026-12-30",
+  "totalCents": 3782,
+  "depositCents": 0,
+  "items": [
+    {
+      "rawName": "COCA COLA",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 169,
+      "lineTotalCents": 169
+    },
+    {
+      "rawName": "TASCHENTÜCHER 30X10",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 275,
+      "lineTotalCents": 275
+    },
+    {
+      "rawName": "FRANZ. STEINOFEN BAGUE",
+      "quantity": 2,
+      "unit": "PIECE",
+      "unitPriceCents": 119,
+      "lineTotalCents": 238
+    },
+    {
+      "rawName": "FUSILLI",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 59,
+      "lineTotalCents": 59
+    },
+    {
+      "rawName": "TK HERZOGIN KARTOFFELN",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 169,
+      "lineTotalCents": 169
+    },
+    {
+      "rawName": "GRANA PADANO GER. 150G",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 339,
+      "lineTotalCents": 339
+    },
+    {
+      "rawName": "LASAGNEBLÄTTER",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 99,
+      "lineTotalCents": 99
+    },
+    {
+      "rawName": "BIO SNACKMÖHREN 200G",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 119,
+      "lineTotalCents": 119
+    },
+    {
+      "rawName": "FEINSCHMECKER-SAUCEN",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 79,
+      "lineTotalCents": 79
+    },
+    {
+      "rawName": "KÜCHENKRÄUTER IM GLAS",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 129,
+      "lineTotalCents": 129
+    },
+    {
+      "rawName": "GURKEN",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 111,
+      "lineTotalCents": 111
+    },
+    {
+      "rawName": "ZAZIKI",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 149,
+      "lineTotalCents": 149
+    },
+    {
+      "rawName": "PAPRIKA MIX",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 249,
+      "lineTotalCents": 249
+    },
+    {
+      "rawName": "PASSIERTE TOMATEN",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 65,
+      "lineTotalCents": 65
+    },
+    {
+      "rawName": "CHERRYRISPENTOMATEN 30",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 279,
+      "lineTotalCents": 279
+    },
+    {
+      "rawName": "ANTIPASTI CREME",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 149,
+      "lineTotalCents": 149
+    },
+    {
+      "rawName": "DIP SORTIMENT",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 159,
+      "lineTotalCents": 159
+    },
+    {
+      "rawName": "ROSENBRÖTCHEN HELL DUN",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 159,
+      "lineTotalCents": 159
+    },
+    {
+      "rawName": "GUTFRIED GEFL./HÄHN. F",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 369,
+      "lineTotalCents": 369
+    },
+    {
+      "rawName": "VEGANE MIX-FEINKOST",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 99,
+      "lineTotalCents": 99
+    },
+    {
+      "rawName": "HACKFLEISCH GEM. 500 Q",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 319,
+      "lineTotalCents": 319
+    }
+  ],
+  "notes": [
+    "Contains a deposit charge and a deposit refund of 0,25 each (net 0): not listed as items, depositCents is 0.",
+    "The line '2 x 1,19' sits above FRANZ. STEINOFEN BAGUE, not below TASCHENTÜCHER."
+  ]
+}
