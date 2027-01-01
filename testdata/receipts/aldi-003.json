@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "store": "ALDI",
+  "purchasedOn": "2026-12-28",
+  "totalCents": 4146,
+  "depositCents": 0,
+  "items": [
+    {
+      "rawName": "KONDENSMILCH 4,0%",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 69,
+      "lineTotalCents": 69
+    },
+    {
+      "rawName": "TOILETTENPAPIER 4-LAGI",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 485,
+      "lineTotalCents": 485
+    },
+    {
+      "rawName": "ACTIMEL XXXL",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 333,
+      "lineTotalCents": 333
+    },
+    {
+      "rawName": "CHAMPIGNONS BRAUN 400G",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 219,
+      "lineTotalCents": 219
+    },
+    {
+      "rawName": "BLACK ANGUS FONDUE 500",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 799,
+      "lineTotalCents": 799
+    },
+    {
+      "rawName": "GRANA PADANO GER. 150G",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 339,
+      "lineTotalCents": 339
+    },
+    {
+      "rawName": "HÄHN.BRUSTF. TEILST. Q",
+      "quantity": 2,
+      "unit": "PIECE",
+      "unitPriceCents": 679,
+      "lineTotalCents": 1358
+    },
+    {
+      "rawName": "HAUSHALTSROLLEN 4X64",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 265,
+      "lineTotalCents": 265
+    },
+    {
+      "rawName": "CHERRYRISPENTOMATEN 30",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 279,
+      "lineTotalCents": 279
+    }
+  ],
+  "notes": [
+    "The line '2 x 6,79' sits above HÄHN.BRUSTF., not below GRANA PADANO.",
+    "Receipt notes a technical defect of the security device, its timestamps are UTC."
+  ]
+}

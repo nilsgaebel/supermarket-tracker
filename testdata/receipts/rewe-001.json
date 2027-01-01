@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "store": "REWE",
+  "purchasedOn": "2026-12-29",
+  "totalCents": 527,
+  "depositCents": 50,
+  "items": [
+    {
+      "rawName": "FRUCHTG. LAK. DUOS",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 279,
+      "lineTotalCents": 279
+    },
+    {
+      "rawName": "COCA COLA CHERRY",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 99,
+      "lineTotalCents": 99
+    },
+    {
+      "rawName": "MEZZO MIX PET",
+      "quantity": 1,
+      "unit": "PIECE",
+      "unitPriceCents": 99,
+      "lineTotalCents": 99
+    }
+  ],
+  "notes": [
+    "Two deposit lines of 0,25 are not items: depositCents is 50.",
+    "Other store: total is labelled SUMME.",
+    "Date appears in a separate block as dd.mm.yyyy."
+  ]
+}

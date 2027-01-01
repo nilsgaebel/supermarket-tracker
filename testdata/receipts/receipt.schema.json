@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "receipt.schema.json",
+  "title": "Receipt (expected extraction result)",
+  "description": "Expected values for one receipt photo. Amounts are integer cents in EUR. Items are products only. Deposit lines (Pfand, Leergutrückgabe) are not items: their net amount is depositCents. Rule: sum(items.lineTotalCents) + depositCents == totalCents (checked by scripts/validate_fixtures.py, not expressible in JSON Schema).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "store",
+    "purchasedOn",
+    "totalCents",
+    "depositCents",
+    "items"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1,
+      "description": "Version of this receipt format. Increase it when the format changes incompatibly."
+    },
+    "store": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Store chain in upper case, without branch or address, e.g. ALDI or REWE."
+    },
+    "purchasedOn": {
+      "type": "string",
+      "format": "date",
+      "description": "Local purchase date (Europe/Berlin) as YYYY-MM-DD. Take the payment date, not technical UTC timestamps. The time of day is deliberately not stored."
+    },
+    "totalCents": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Amount to pay as printed (ZU ZAHLEN / SUMME)."
+    },
+    "depositCents": {
+      "type": "integer",
+      "description": "Net bottle deposit on this receipt: deposit charged minus deposit refunded (Pfand minus Leergutrückgabe). Negative if more was refunded than charged. 0 if there is none."
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/item"
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Optional: what makes this receipt tricky, for humans reading the test results."
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rawName",
+        "quantity",
+        "unit",
+        "unitPriceCents",
+        "lineTotalCents"
+      ],
+      "properties": {
+        "rawName": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Name exactly as printed, including truncation and abbreviations."
+        },
+        "quantity": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Number of pieces, or weight in kg for weighed goods. Aldi prints 'n x price' on the line BEFORE the article it belongs to."
+        },
+        "unit": {
+          "enum": [
+            "PIECE",
+            "KG"
+          ],
+          "description": "PIECE: quantity counts pieces. KG: quantity is a weight in kg (weighed goods)."
+        },
+        "unitPriceCents": {
+          "type": "integer",
+          "description": "Price per piece or per kg."
+        },
+        "lineTotalCents": {
+          "type": "integer",
+          "description": "Printed line amount. Must equal round(quantity * unitPriceCents)."
+        }
+      }
+    }
+  }
+}
